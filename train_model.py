@@ -1,12 +1,3 @@
-"""Train and save the heart disease classifier.
-
-Expected CSV columns are the standard Heart Failure Prediction dataset columns:
-Age, Sex, ChestPainType, RestingBP, Cholesterol, FastingBS, RestingECG,
-MaxHR, ExerciseAngina, Oldpeak, ST_Slope, HeartDisease.
-
-Run:
-    python train_model.py --data heart.csv
-"""
 
 from argparse import ArgumentParser
 from pathlib import Path
